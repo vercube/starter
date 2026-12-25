@@ -8,7 +8,7 @@
   "scripts": {
     "build": "vercube build",
     "dev": "vercube dev",
-    "test:tscheck": "tsc --noEmit",
+    "test:tscheck": "tsrs --noEmit --fast",
     "test:lint": "oxlint . && oxfmt --check",
     "lint:fix": "oxlint --fix . && oxfmt --no-error-on-unmatched-pattern"
   },
@@ -24,6 +24,6 @@
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "tslib": "^2.9.1",
-    "typescript": "^7.1.2"
+    "tsrs": "^7.1.0"
   }
 }
